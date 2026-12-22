@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>BWB Competitor Content Pulse — Q4 2026 (4 Brands)</title>
+  <title>BWB - Competitor Monitoring Dashboard</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+Sans+TH:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap">
@@ -320,15 +320,11 @@
     <section id="sec-exec" class="sheet">
       <header class="masthead">
         <div>
-          <h1>ภาพรวมคู่แข่งไตรมาส 4 (Q4 2026): 4 แบรนด์เทียบกันรายสัปดาห์</h1>
+          <h1>BWB - Competitor Monitoring Dashboard</h1>
           <p class="mast-sub">ดูจังหวะการลงโพสต์และจำนวน KOL ควบคู่กัน คลิกที่แท่งกราฟหรือหมวดสินค้าเพื่อเปิดดูโพสต์และคลิปต้นทางได้ทันที</p>
         </div>
         <div class="mast-meta">
-          <span class="pill-status" id="active-period-badge">ธันวาคม 2026</span>
-          <div class="mast-tags">
-            <span class="mast-tag">MizuMi: เฉพาะ Cushion</span>
-            <span class="mast-tag">Facebook · Instagram · TikTok</span>
-          </div>
+          <span class="pill-status">อัปเดตล่าสุด 23 ธ.ค. 2026</span>
         </div>
       </header>
 
@@ -951,8 +947,6 @@
 
     function renderCharts() {
       renderMonthTabs();
-      const mObj = DATA.months.find(m => m.id === state.month);
-      document.getElementById('active-period-badge').textContent = mObj.label;
       renderLegend();
       renderBigChart('chart-brand-posts', 'brand');
       renderBigChart('chart-kol-count', 'kol');
