@@ -284,16 +284,107 @@
     .src-btn { text-decoration:none; font-size:11.5px; font-weight:700; color:var(--purple); background:var(--purple-soft); padding:3px 9px; border-radius:5px; }
     .foot-note { font-size:11.5px; color:var(--ink-3); border-top:1px solid var(--rule); padding-top:12px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; }
 
+    /* Brand Video & Post Feed */
+    .feed-tabs { display:flex; flex-wrap:wrap; gap:8px; border-bottom:1px solid var(--rule); padding-bottom:12px; }
+    .feed-tab {
+      display:inline-flex; align-items:center; gap:7px;
+      border:1px solid var(--rule-2); background:#fff; color:var(--ink);
+      border-radius:999px; padding:7px 14px; font:inherit; font-size:12.5px; font-weight:700;
+      cursor:pointer; transition:all .15s ease;
+    }
+    .feed-tab:hover { border-color:var(--ink); }
+    .feed-tab.active { background:var(--ink); color:#fff; border-color:var(--ink); }
+    .feed-tab .tab-cnt {
+      font-size:11px; font-weight:700; padding:1px 7px; border-radius:999px;
+      background:var(--sheet-2); color:var(--ink-2);
+    }
+    .feed-tab.active .tab-cnt { background:rgba(255,255,255,.18); color:#fff; }
+    .feed-controls {
+      display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;
+      background:var(--sheet-2); border:1px solid var(--rule); border-radius:10px; padding:10px 14px;
+    }
+    .feed-pills { display:inline-flex; flex-wrap:wrap; gap:6px; }
+    .feed-pill {
+      border:1px solid var(--rule-2); background:#fff; color:var(--ink-2);
+      border-radius:999px; padding:5px 12px; font:inherit; font-size:12px; font-weight:600; cursor:pointer;
+    }
+    .feed-pill:hover { color:var(--ink); border-color:var(--ink); }
+    .feed-pill.active { background:var(--purple); color:#fff; border-color:var(--purple); }
+    .feed-sort-wrap { display:inline-flex; align-items:center; gap:8px; font-size:12px; color:var(--ink-2); font-weight:600; }
+    .feed-sel {
+      border:1px solid var(--rule-2); background:#fff; color:var(--ink);
+      border-radius:8px; padding:5px 10px; font:inherit; font-size:12px; font-weight:600; cursor:pointer;
+    }
+    .feed-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; }
+    .feed-card {
+      background:#fff; border:1px solid var(--rule); border-radius:12px; padding:14px;
+      display:flex; flex-direction:column; gap:10px;
+    }
+    .feed-card-top { display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; }
+    .feed-badges { display:inline-flex; align-items:center; gap:6px; flex-wrap:wrap; }
+    .kol-pill { font-size:10px; font-weight:700; padding:2px 7px; border-radius:4px; background:var(--purple-soft); color:var(--purple); }
+    .feed-date { font-size:11px; color:var(--ink-3); font-weight:600; }
+    .vid-wrap {
+      position:relative; width:100%; border-radius:10px; overflow:hidden;
+      background:#14121C; border:1px solid var(--rule);
+    }
+    .vid-play-btn {
+      width:100%; min-height:132px; border:none; margin:0; padding:18px 16px;
+      background:linear-gradient(135deg, #1E1A2E 0%, #2D2647 100%);
+      color:#fff; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px;
+      font:inherit; cursor:pointer; transition:filter .15s ease;
+    }
+    .vid-play-btn:hover { filter:brightness(1.12); }
+    .vid-play-icon {
+      width:42px; height:42px; border-radius:999px; background:rgba(255,255,255,.16);
+      border:1px solid rgba(255,255,255,.32); display:flex; align-items:center; justify-content:center;
+      font-size:16px; line-height:1;
+    }
+    .vid-play-lbl { font-size:12.5px; font-weight:700; }
+    .vid-play-sub { font-size:11px; color:rgba(255,255,255,.72); }
+    .vid-wrap iframe { width:100%; height:560px; border:0; display:block; background:#fff; }
+    .feed-metrics {
+      display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px;
+      font-size:12px; color:var(--ink-2); font-variant-numeric:tabular-nums;
+    }
+    .feed-metrics b { color:var(--ink); font-family:var(--display); }
+    .feed-prod-pill {
+      display:inline-block; font-size:11px; font-weight:600;
+      background:var(--sheet-2); color:var(--ink-2); border:1px solid var(--rule);
+      padding:2px 8px; border-radius:5px; align-self:flex-start;
+    }
+    .feed-cap {
+      margin:0; font-size:12.5px; color:var(--ink-2); line-height:1.48;
+      display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden;
+    }
+    .feed-foot {
+      margin-top:auto; padding-top:8px; border-top:1px solid var(--rule);
+      display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;
+    }
+    .feed-empty {
+      grid-column:1 / -1; text-align:center; padding:28px 16px;
+      background:var(--sheet-2); border:1px solid var(--rule); border-radius:10px;
+      color:var(--ink-2); font-size:13px;
+    }
+    .load-more-wrap { display:flex; justify-content:center; align-items:center; gap:12px; padding-top:4px; }
+    .load-more-btn {
+      border:1px solid var(--ink); background:#fff; color:var(--ink);
+      border-radius:999px; padding:8px 20px; font:inherit; font-size:12.5px; font-weight:700;
+      cursor:pointer; transition:background .15s, color .15s;
+    }
+    .load-more-btn:hover { background:var(--ink); color:#fff; }
+
     @media (max-width: 1120px) {
       .grid-4, .grid-2 { grid-template-columns:1fr 1fr; }
+      .feed-grid { grid-template-columns:repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 720px) {
-      .grid-4, .grid-2 { grid-template-columns:1fr; }
+      .grid-4, .grid-2, .feed-grid { grid-template-columns:1fr; }
       .mast-meta { text-align:left; align-items:flex-start; }
       .mast-tags { justify-content:flex-start; }
     }
     @media print {
-      .topnav, .period-bar, .drawer, .drawer-backdrop { display:none !important; }
+      .topnav, .period-bar, .drawer, .drawer-backdrop, .feed-controls, .load-more-wrap { display:none !important; }
       body { background:#fff; }
       .sheet { box-shadow:none; border:none; padding:10px 14px; }
       .page-break { page-break-before:always; }
@@ -310,7 +401,8 @@
       <a href="#sec-exec">1. Executive Summary</a>
       <a href="#sec-top5">2. Top 5 Products (30D)</a>
       <a href="#sec-strategic">3. Strategic Summary</a>
-      <a href="#sec-resources">4. Resources</a>
+      <a href="#sec-feed">4. Video &amp; Post Feed</a>
+      <a href="#sec-resources">5. Resources</a>
       <button class="btn-print" onclick="window.print()">Print / Save PDF</button>
     </div>
   </nav>
@@ -540,7 +632,39 @@
     </article></div>
     </section>
 
-    <!-- SECTION 4: RESOURCES -->
+    <!-- SECTION 4: BRAND VIDEO & POST FEED -->
+    <section id="sec-feed" class="sheet page-break">
+      <div class="section-head">
+        <div>
+          <h2>Video &amp; Post Feed (แยกตามแบรนด์)</h2>
+          <p class="sub">รวมโพสต์แบรนด์และคลิป KOL จากช่วง Q4 2026 — คลิป TikTok กดเล่นในหน้านี้ได้ทันที (โหลดเฉพาะคลิปที่กดเพื่อความลื่นไหล)</p>
+        </div>
+      </div>
+
+      <div class="feed-tabs" id="feed-brand-tabs" role="tablist" aria-label="เลือกแบรนด์"></div>
+
+      <div class="feed-controls">
+        <div class="feed-pills" id="feed-source-pills" role="group" aria-label="กรองแหล่งที่มา">
+          <button type="button" class="feed-pill active" data-source="all">ทั้งหมด</button>
+          <button type="button" class="feed-pill" data-source="brand">โพสต์แบรนด์</button>
+          <button type="button" class="feed-pill" data-source="kol">คลิป KOL</button>
+        </div>
+        <div class="feed-sort-wrap">
+          <span id="feed-count-lbl"></span>
+          <label for="feed-sort-sel">เรียงตาม</label>
+          <select id="feed-sort-sel" class="feed-sel">
+            <option value="views" selected>Views สูงสุด</option>
+            <option value="engagement">Engagement สูงสุด</option>
+            <option value="latest">ล่าสุด</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="feed-grid" id="feed-grid"></div>
+      <div class="load-more-wrap" id="feed-load-more"></div>
+    </section>
+
+    <!-- SECTION 5: RESOURCES -->
     <section id="sec-resources" class="sheet page-break">
       <div class="section-head">
         <div>
@@ -952,6 +1076,165 @@
       });
     }
 
+    const feedState = {
+      brand: 'supermom',
+      source: 'all',
+      sort: 'views',
+      shown: 12,
+    };
+
+    function extractTikTokId(url) {
+      if (!url) return null;
+      const m = String(url).match(/\/video\/(\d+)/);
+      return m ? m[1] : null;
+    }
+
+    function getFeedItems(bid, source) {
+      const brandItems = source === 'kol' ? [] : DATA.brand_posts
+        .filter(p => p.brand_id === bid)
+        .map(p => ({ ...p, kind: 'brand' }));
+      const kolItems = source === 'brand' ? [] : DATA.kol_posts
+        .filter(k => k.brand_id === bid)
+        .map(k => ({ ...k, platform: 'TikTok', kind: 'kol' }));
+      return brandItems.concat(kolItems);
+    }
+
+    function renderFeedTabs() {
+      const el = document.getElementById('feed-brand-tabs');
+      if (!el) return;
+      el.innerHTML = DATA.brands.map(b => {
+        const total = DATA.brand_posts.filter(p => p.brand_id === b.id).length
+          + DATA.kol_posts.filter(k => k.brand_id === b.id).length;
+        const active = b.id === feedState.brand;
+        return `<button type="button" class="feed-tab ${active ? 'active' : ''}" role="tab" aria-selected="${active}" data-bid="${b.id}">${esc(b.display_name)} <span class="tab-cnt">${total}</span></button>`;
+      }).join('');
+      el.querySelectorAll('.feed-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          feedState.brand = btn.dataset.bid;
+          feedState.shown = 12;
+          renderFeedTabs();
+          renderFeedGrid();
+        });
+      });
+    }
+
+    function renderFeedGrid() {
+      const grid = document.getElementById('feed-grid');
+      const countLbl = document.getElementById('feed-count-lbl');
+      const moreWrap = document.getElementById('feed-load-more');
+      if (!grid) return;
+
+      let items = getFeedItems(feedState.brand, feedState.source);
+      if (feedState.sort === 'views') {
+        items.sort((a, b) => (Number(b.views || 0) - Number(a.views || 0)) || (Number(b.engagement || 0) - Number(a.engagement || 0)));
+      } else if (feedState.sort === 'engagement') {
+        items.sort((a, b) => (Number(b.engagement || 0) - Number(a.engagement || 0)) || (Number(b.views || 0) - Number(a.views || 0)));
+      } else {
+        items.sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+      }
+
+      const visible = items.slice(0, feedState.shown);
+      if (countLbl) {
+        countLbl.textContent = `แสดง ${visible.length} จาก ${items.length} รายการ`;
+      }
+
+      if (!visible.length) {
+        grid.innerHTML = '<div class="feed-empty">ไม่พบโพสต์หรือคลิปตามตัวกรองที่เลือก</div>';
+        if (moreWrap) moreWrap.innerHTML = '';
+        return;
+      }
+
+      grid.innerHTML = visible.map(item => {
+        const pcls = item.platform === 'Facebook' ? 'plat-fb' : (item.platform === 'Instagram' ? 'plat-ig' : 'plat-tt');
+        const vid = item.platform === 'TikTok' ? extractTikTokId(item.url) : null;
+        const kindBadge = item.kind === 'kol'
+          ? `<span class="kol-pill">KOL · ${esc(item.tier)}</span>`
+          : `<span class="plat-pill ${pcls}">${esc(item.platform)}</span>`;
+        const authorLine = item.kind === 'kol'
+          ? `<span class="feed-date"><b>@${esc(item.author)}</b> · ${esc(fmtThaiDate(item.date))}</span>`
+          : `<span class="feed-date">${esc(fmtThaiDate(item.date))}</span>`;
+        const playerHtml = vid
+          ? `<div class="vid-wrap" data-vid="${esc(vid)}">
+               <button type="button" class="vid-play-btn" data-vid="${esc(vid)}" aria-label="เล่นวิดีโอ TikTok">
+                 <span class="vid-play-icon" aria-hidden="true">▶</span>
+                 <span class="vid-play-lbl">เล่นวิดีโอในหน้านี้</span>
+                 <span class="vid-play-sub">TikTok Embed · โหลดเมื่อกดเท่านั้น</span>
+               </button>
+             </div>`
+          : '';
+        const srcBtn = item.url && item.url.startsWith('https://')
+          ? `<a href="${esc(item.url)}" target="_blank" rel="noopener" class="src-btn">เปิดต้นทาง ↗</a>`
+          : '';
+        const profBtn = item.kind === 'kol' && item.profile_url && item.profile_url.startsWith('https://')
+          ? `<a href="${esc(item.profile_url)}" target="_blank" rel="noopener" class="src-btn">โปรไฟล์ ↗</a>`
+          : '';
+        const prodName = String(item.product || 'รวมหลายสินค้า').split(' (')[0];
+        return `
+          <article class="feed-card">
+            <div class="feed-card-top">
+              <div class="feed-badges">${kindBadge}</div>
+              ${authorLine}
+            </div>
+            ${playerHtml}
+            <div class="feed-metrics">
+              <span><b>${fmtNum(item.views)}</b> Views</span>
+              <span><b>${fmtNum(item.engagement)}</b> Eng</span>
+              ${item.kind === 'kol' && item.fans ? `<span>${fmtNum(item.fans)} Followers</span>` : ''}
+            </div>
+            <span class="feed-prod-pill">${esc(prodName)}</span>
+            <p class="feed-cap">${esc(item.caption || '(ไม่มีแคปชัน)')}</p>
+            <div class="feed-foot">
+              <span class="src-meta">${esc(item.week || '')}</span>
+              <div class="src-links">${profBtn}${srcBtn}</div>
+            </div>
+          </article>`;
+      }).join('');
+
+      grid.querySelectorAll('.vid-play-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const vid = btn.dataset.vid;
+          const wrap = btn.closest('.vid-wrap');
+          if (!wrap || !vid) return;
+          wrap.innerHTML = `<iframe src="https://www.tiktok.com/embed/v2/${encodeURIComponent(vid)}" loading="lazy" allowfullscreen allow="encrypted-media;" title="TikTok video ${esc(vid)}"></iframe>`;
+        });
+      });
+
+      if (moreWrap) {
+        const remaining = items.length - visible.length;
+        if (remaining > 0) {
+          const nextStep = Math.min(12, remaining);
+          moreWrap.innerHTML = `<button type="button" class="load-more-btn" id="feed-more-btn">แสดงเพิ่มอีก ${nextStep} รายการ (เหลือ ${remaining})</button>`;
+          document.getElementById('feed-more-btn').addEventListener('click', () => {
+            feedState.shown += 12;
+            renderFeedGrid();
+          });
+        } else {
+          moreWrap.innerHTML = '';
+        }
+      }
+    }
+
+    function initFeedControls() {
+      document.querySelectorAll('#feed-source-pills .feed-pill').forEach(btn => {
+        btn.addEventListener('click', () => {
+          feedState.source = btn.dataset.source;
+          feedState.shown = 12;
+          document.querySelectorAll('#feed-source-pills .feed-pill').forEach(p => p.classList.toggle('active', p === btn));
+          renderFeedGrid();
+        });
+      });
+      const sortSel = document.getElementById('feed-sort-sel');
+      if (sortSel) {
+        sortSel.addEventListener('change', () => {
+          feedState.sort = sortSel.value;
+          feedState.shown = 12;
+          renderFeedGrid();
+        });
+      }
+      renderFeedTabs();
+      renderFeedGrid();
+    }
+
     function renderCharts() {
       renderMonthTabs();
       renderLegend();
@@ -963,6 +1246,7 @@
     renderCharts();
     renderTop5();
     applyBrandVisibility();
+    initFeedControls();
   </script>
 </body>
 </html>
